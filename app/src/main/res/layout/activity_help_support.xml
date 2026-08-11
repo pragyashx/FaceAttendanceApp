@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_gray"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_medium">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/help_faq"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_size_heading"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/faqQuestion1"
+            style="@style/HelpQuestion"
+            android:text="@string/help_question_1" />
+        <TextView
+            android:id="@+id/faqAnswer1"
+            style="@style/HelpAnswer"
+            android:text="@string/help_answer_1" />
+        <TextView
+            android:id="@+id/faqQuestion2"
+            style="@style/HelpQuestion"
+            android:text="@string/help_question_2" />
+        <TextView
+            android:id="@+id/faqAnswer2"
+            style="@style/HelpAnswer"
+            android:text="@string/help_answer_2" />
+        <TextView
+            android:id="@+id/faqQuestion3"
+            style="@style/HelpQuestion"
+            android:text="@string/help_question_3" />
+        <TextView
+            android:id="@+id/faqAnswer3"
+            style="@style/HelpAnswer"
+            android:text="@string/help_answer_3" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_large"
+            android:text="@string/help_contact"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_size_large"
+            android:textStyle="bold" />
+        <Button
+            android:id="@+id/btnContactEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/help_contact_email" />
+        <Button
+            android:id="@+id/btnContactPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/help_contact_phone" />
+    </LinearLayout>
+</ScrollView>

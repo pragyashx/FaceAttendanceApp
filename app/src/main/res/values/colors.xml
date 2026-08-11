@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_purple">#5B4CFF</color>
+    <color name="primary_purple_dark">#4435D9</color>
+    <color name="primary_purple_light">#7B6CFF</color>
+    
+    <!-- Status Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="success_green_light">#E8F5E9</color>
+    <color name="error_red">#F44336</color>
+    <color name="error_red_light">#FFEBEE</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="warning_orange_light">#FFF3E0</color>
+    <color name="info_blue">#2196F3</color>
+    <color name="info_blue_light">#E3F2FD</color>
+    
+    <!-- Background Colors -->
+    <color name="background_white">#FFFFFF</color>
+    <color name="background_gray">#F5F5F5</color>
+    <color name="card_background">#FAFAFA</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="background_color">#FFFFFF</color>
+    <color name="primary_color">#5B4CFF</color>
+    <color name="primary">#5B4CFF</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="green">#4CAF50</color>
+    <color name="orange">#FF9800</color>
+    <color name="red">#F44336</color>
+    
+    <!-- Other Colors -->
+    <color name="divider_gray">#E0E0E0</color>
+    <color name="border_gray">#BDBDBD</color>
+    <color name="icon_gray">#757575</color>
+    <color name="ripple_gray">#E0E0E0</color>
+    
+    <!-- Launcher Icon -->
+    <color name="ic_launcher_background">#5B4CFF</color>
+    
+    <!-- Material Design Colors -->
+    <color name="purple_200">#BBDEFB</color>
+    <color name="purple_500">#5B4CFF</color>
+    <color name="purple_700">#4435D9</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

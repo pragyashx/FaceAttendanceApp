@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Face Attendance</string>
+    <string name="app_tagline">Smart Attendance with Face Recognition</string>
+    
+    <!-- Splash Screen -->
+    <string name="splash_loading">Loading…</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Login to continue</string>
+    <string name="login_name">Name</string>
+    <string name="login_enrollment">Enrollment Number / Employee ID</string>
+    <string name="login_password">Password</string>
+    <string name="login_remember_me">Remember Me</string>
+    <string name="login_button">LOGIN</string>
+    <string name="login_forgot_password">Forgot Password?</string>
+    <string name="login_register">Don\'t have an account? Register</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_welcome">Welcome Back!</string>
+    <string name="dashboard_hello">Hello, %1$s</string>
+    <string name="dashboard_todays_attendance">Today\'s Attendance</string>
+    <string name="dashboard_total_students">Total Students</string>
+    <string name="dashboard_present">Present</string>
+    <string name="dashboard_absent">Absent</string>
+    <string name="dashboard_quick_actions">Quick Actions</string>
+    <string name="dashboard_take_attendance">Take Attendance</string>
+    <string name="dashboard_student_list">Student List</string>
+    <string name="dashboard_attendance_history">Attendance History</string>
+    <string name="dashboard_reports">Reports</string>
+    <string name="dashboard_add_student">Add Student</string>
+    <string name="dashboard_settings">Settings</string>
+    
+    <!-- Register Student -->
+    <string name="register_student_title">Register Student</string>
+    <string name="register_student_photo">Profile Photo</string>
+    <string name="register_student_name">Full Name</string>
+    <string name="register_student_enrollment">Enrollment Number</string>
+    <string name="register_student_password">Password</string>
+    <string name="register_student_confirm_password">Confirm Password</string>
+    <string name="register_student_course">Select Course</string>
+    <string name="register_student_semester">Select Semester</string>
+    <string name="register_student_button">REGISTER STUDENT</string>
+    
+    <!-- Face Enrollment -->
+    <string name="face_enrollment_title">Face Enrollment</string>
+    <string name="face_enrollment_instruction">Look at the camera and capture your face from different angles</string>
+    <string name="face_enrollment_progress">Capturing… %1$d/5</string>
+    <string name="face_enrollment_cancel">CANCEL</string>
+    <string name="face_enrollment_complete">Face enrollment completed successfully!</string>
+    <string name="face_overlay">Face detection overlay</string>
+    <string name="status_icon">Status icon</string>
+    <string name="capturing_progress">Capturing… 0/5</string>
+    <string name="processing">Processing…</string>
+    <string name="cancel">CANCEL</string>
+    
+    <!-- Take Attendance -->
+    <string name="take_attendance_title">Take Attendance</string>
+    <string name="take_attendance_course">Select Course</string>
+    <string name="take_attendance_subject">Select Subject</string>
+    <string name="take_attendance_semester">Select Semester</string>
+    <string name="take_attendance_date_time">%1$s, %2$s</string>
+    <string name="take_attendance_start">START ATTENDANCE</string>
+    
+    <!-- Face Scanning -->
+    <string name="face_scanning_title">Face Scanning</string>
+    <string name="face_scanning_scanning">Scanning…</string>
+    <string name="face_scanning_progress">%1$d%%</string>
+    <string name="face_scanning_cancel">CANCEL</string>
+    <string name="face_scanning_no_match">No match found. Please try again.</string>
+    
+    <!-- Attendance Result -->
+    <string name="attendance_result_success">Attendance Marked Successfully!</string>
+    <string name="attendance_result_name">Name: %1$s</string>
+    <string name="attendance_result_enrollment">Enrollment No: %1$s</string>
+    <string name="attendance_result_course">Course &amp; Semester: %1$s - %2$s</string>
+    <string name="attendance_result_subject">Subject: %1$s</string>
+    <string name="attendance_result_date_time">%1$s | %2$s</string>
+    <string name="attendance_result_offline">Saved offline. It will sync automatically when you reconnect.</string>
+    <string name="attendance_result_done">DONE</string>
+    
+    <!-- Attendance History -->
+    <string name="attendance_history_title">Attendance History</string>
+    <string name="attendance_history_filter_subject">Select Subject</string>
+    <string name="attendance_history_filter_month">Select Month</string>
+    <string name="attendance_history_no_records">No attendance records found</string>
+    
+    <!-- Student List -->
+    <string name="student_list_title">Student List</string>
+    <string name="student_list_search">Search by name or enrollment…</string>
+    <string name="student_list_no_students">No students found</string>
+    <string name="student_list_menu_view">View Profile</string>
+    <string name="student_list_menu_edit">Edit Details</string>
+    <string name="student_list_menu_attendance">View Attendance</string>
+    <string name="student_list_menu_delete">Delete Student</string>
+    
+    <!-- Reports -->
+    <string name="reports_title">Reports</string>
+    <string name="reports_overall_attendance">Overall Attendance</string>
+    <string name="reports_present">Present: %1$d (%2$d%%)</string>
+    <string name="reports_absent">Absent: %1$d (%2$d%%)</string>
+    <string name="reports_export">EXPORT REPORT</string>
+    <string name="reports_export_excel">Export as Excel</string>
+    <string name="reports_export_pdf">Export as PDF</string>
+    
+    <!-- Profile / Settings -->
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_change_password">Change Password</string>
+    <string name="profile_app_settings">App Settings</string>
+    <string name="profile_help_support">Help &amp; Support</string>
+    <string name="profile_about">About App</string>
+    <string name="profile_logout">Logout</string>
+    <string name="notification_history_title">Notification History</string>
+    <string name="notification_history_empty">No notifications yet</string>
+    <string name="notification_unread">Unread</string>
+    <string name="notification_delete_confirmation">Delete this notification?</string>
+
+    <!-- Settings and support -->
+    <string name="settings_enable_notifications">Enable notifications</string>
+    <string name="settings_notification_sound">Notification sound</string>
+    <string name="settings_low_attendance">Low attendance alerts</string>
+    <string name="settings_theme">App theme</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_description">Face Attendance helps colleges record attendance quickly and securely with face recognition.</string>
+    <string name="about_changelog_title">What\'s new</string>
+    <string name="about_changelog">Phase 6 adds push notifications, notification history, profile controls, password management, offline attendance queueing, and automatic synchronization.</string>
+    <string name="about_developer">Developed for education teams using secure Firebase services.</string>
+    <string name="about_licenses">This app uses AndroidX, Firebase, CameraX, ML Kit, TensorFlow Lite, Room, and WorkManager.</string>
+    <string name="about_privacy">Privacy policy</string>
+    <string name="about_terms">Terms of service</string>
+    <string name="help_faq">Frequently asked questions</string>
+    <string name="help_question_1">How do I enroll a face?</string>
+    <string name="help_answer_1">Open Student List, select a student, and choose Face Enrollment. Follow the camera instructions.</string>
+    <string name="help_question_2">Why is attendance marked offline?</string>
+    <string name="help_answer_2">Attendance is saved securely on the device and synchronized automatically when an internet connection returns.</string>
+    <string name="help_question_3">How can I change my password?</string>
+    <string name="help_answer_3">Open Profile and Settings, choose Change Password, then verify your current password.</string>
+    <string name="help_contact">Contact support</string>
+    <string name="help_contact_email">Email support</string>
+    <string name="help_contact_phone">Call support</string>
+    
+    <!-- Common -->
+    <string name="common_loading">Loading…</string>
+    <string name="common_error">An error occurred. Please try again.</string>
+    <string name="common_no_internet">No internet connection</string>
+    <string name="offline_mode">Offline mode: changes will sync when you reconnect</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_ok">OK</string>
+    <string name="common_no_handler">No supported app is installed.</string>
+    <string name="common_yes">Yes</string>
+    <string name="common_no">No</string>
+    <string name="common_save">Save</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_view">View</string>
+    
+    <!-- Validation Messages -->
+    <string name="validation_required">This field is required</string>
+    <string name="validation_invalid_email">Invalid email address</string>
+    <string name="validation_password_min">Password must be at least 6 characters</string>
+    <string name="validation_password_mismatch">Passwords do not match</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_rationale">Camera permission is required for face recognition</string>
+    <string name="permission_storage_rationale">Storage permission is required to save reports</string>
+    
+    <!-- Navigation Drawer -->
+    <string name="nav_drawer_open">Open navigation drawer</string>
+    <string name="nav_drawer_close">Close navigation drawer</string>
+
+    <string-array name="theme_options">
+        <item>Use system setting</item>
+        <item>Light</item>
+        <item>Dark</item>
+    </string-array>
+    <string-array name="theme_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+</resources>
